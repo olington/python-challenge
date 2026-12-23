@@ -1,54 +1,163 @@
-# python-challenge
-In this Challenge, you are tasked with creating a Python script to analyse the financial records of your company. You will be given a financial dataset called budget_data.csv. The dataset is composed of two columns: "Date" and "Profit/Losses".
+# Financial and Electoral Data Analysis with Python
 
-Your task is to create a Python script that analyses the records to calculate each of the following values:
+## Project Overview
 
-The total number of months included in the dataset
+This project demonstrates the application of Python in analysing financial records and electoral data to extract meaningful insights and automate reporting processes.
 
-The net total amount of "Profit/Losses" over the entire period
+The project consists of two independent analyses:
 
-The changes in "Profit/Losses" over the entire period, and then the average of those changes
+- **PyBank:** Financial performance analysis using historical profit and loss records.
+- **PyPoll:** Electoral data analysis to determine voter distribution, candidate performance and election outcomes.
 
-The greatest increase in profits (date and amount) over the entire period
+Both analyses demonstrate how raw CSV data can be transformed into structured reports that support informed decision-making.
 
-The greatest decrease in profits (date and amount) over the entire period
+## Project Objectives
 
-Your analysis should align with the following results:
+- Extract and process data from CSV files.
+- Calculate key performance indicators (KPIs).
+- Identify trends and significant changes in financial performance.
+- Analyse voter distribution and candidate performance.
+- Automate the generation of analytical reports.
+- Present findings in a clear and understandable format.
 
-Financial Analysis
-----------------------------
-Total Months: 86
-Total: $22564198
-Average Change: $-8311.11
-Greatest Increase in Profits: Aug-16 ($1862002)
-Greatest Decrease in Profits: Feb-14 ($-1825558)
-In addition, your final script should both print the analysis to the terminal and export a text file with the results.
+## Technologies and Technical Skills
 
-PyPoll Instructions
-In this Challenge, you are tasked with helping a small, rural U.S. town modernise its vote-counting process.
+- Python
+- CSV file processing
+- Data manipulation
+- Exploratory data analysis
+- Statistical calculations
+- Python lists and dictionaries
+- Conditional statements and loops
+- File handling
+- Automated reporting
+- Git and GitHub
 
-You will be given a set of poll data called election_data.csv. The dataset is composed of three columns: "Voter ID", "County", and "Candidate". Your task is to create a Python script that analyzes the votes and calculates each of the following values:
+## Project 1: PyBank — Financial Performance Analysis
 
-The total number of votes cast
+### Business Problem
 
-A complete list of candidates who received votes
+Understanding financial performance over time is important for identifying changes in profitability, monitoring business performance and supporting financial planning.
 
-The percentage of votes each candidate won
+This analysis examines historical financial records to evaluate overall profitability, monthly financial changes and periods of significant financial gain or decline.
 
-The total number of votes each candidate won
+### Dataset Description
 
-The winner of the election based on popular vote
+The `budget_data.csv` dataset contains 86 monthly financial records with the following variables:
 
-Your analysis should align with the following results:
+| Variable | Description |
+|---|---|
+| Date | Month and year of the financial record |
+| Profit/Losses | Financial profit or loss recorded for each month |
 
-Election Results
--------------------------
-Total Votes: 369711
--------------------------
-Charles Casper Stockham: 23.049% (85213)
-Diana DeGette: 73.812% (272892)
-Raymon Anthony Doane: 3.139% (11606)
--------------------------
-Winner: Diana DeGette
--------------------------
-In addition, your final script should both print the analysis to the terminal and export a text file with the results.
+### Analytical Approach
+
+The analysis involved:
+
+1. Importing and processing financial records from a CSV file.
+2. Calculating the total number of months.
+3. Calculating cumulative profits and losses.
+4. Computing month-to-month changes in financial performance.
+5. Calculating the average monthly change.
+6. Identifying the greatest increase and decrease in profits.
+7. Generating an automated financial summary report.
+
+### Analysis Results
+
+| Financial Metric | Result |
+|---|---:|
+| Total Months | 86 |
+| Net Profit/Loss | $22,564,198 |
+| Average Monthly Change | -$8,311.11 |
+| Greatest Increase in Profits | $1,862,002 |
+| Date of Greatest Increase | August 2016 |
+| Greatest Decrease in Profits | -$1,825,558 |
+| Date of Greatest Decrease | February 2014 |
+
+### Key Financial Insights
+
+- The business recorded a positive net financial result of approximately $22.56 million over the 86-month period.
+- Despite the positive cumulative result, the average month-to-month change was negative, indicating that the final monthly financial result was lower than the initial monthly result.
+- August 2016 recorded the greatest monthly increase in profits, at approximately $1.86 million.
+- February 2014 recorded the greatest monthly decrease in profits, at approximately $1.83 million.
+- The large monthly changes highlight the importance of monitoring financial performance and investigating periods of significant fluctuation.
+
+## Project 2: PyPoll — Electoral Data Analysis
+
+### Business Problem
+
+Manual vote counting can be time-consuming and prone to human error, particularly when processing large volumes of electoral records.
+
+This project applies Python to automate vote counting, calculate candidate performance and determine an election winner based on the popular vote.
+
+### Dataset Description
+
+The `election_data.csv` dataset contains 369,711 voting records with three variables:
+
+| Variable | Description |
+|---|---|
+| Voter ID | Voter identification number |
+| County | County associated with the voting record |
+| Candidate | Candidate who received the vote |
+
+### Analytical Approach
+
+The analysis involved:
+
+1. Importing electoral records from a CSV file.
+2. Calculating the total number of votes cast.
+3. Identifying candidates who received votes.
+4. Aggregating votes by candidate.
+5. Calculating each candidate's percentage of the total votes.
+6. Determining the election winner.
+7. Generating an automated election results report.
+
+### Election Results
+
+| Candidate | Total Votes | Vote Percentage |
+|---|---:|---:|
+| Charles Casper Stockham | 85,213 | 23.049% |
+| Diana DeGette | 272,892 | 73.812% |
+| Raymon Anthony Doane | 11,606 | 3.139% |
+| **Total** | **369,711** | **100%** |
+
+**Election Winner: Diana DeGette**
+
+### Key Electoral Insights
+
+- A total of 369,711 votes were processed across three candidates.
+- Diana DeGette received approximately 74% of all votes cast.
+- The winning candidate received 187,679 more votes than the second-placed candidate.
+- Python enabled the automated aggregation and analysis of hundreds of thousands of voting records without manual counting.
+
+## Reporting Automation
+
+Both Python scripts are designed to:
+
+- Read and process raw CSV files.
+- Perform calculations automatically.
+- Display analytical results in the terminal.
+- Export results to text files for documentation and reporting.
+
+This approach improves reporting efficiency, consistency and reproducibility while reducing manual calculations.
+
+## Future Improvements
+
+- Implement data cleaning and validation checks.
+- Use Pandas for more advanced data manipulation.
+- Visualise monthly financial performance and profitability trends.
+- Analyse voter distribution across counties.
+- Develop interactive dashboards using Power BI or Python.
+- Implement exception handling and automated testing.
+
+## Conclusion
+
+This project demonstrates my ability to process raw datasets, perform analytical calculations, identify meaningful insights and automate reporting using Python.
+
+It highlights the practical application of programming and data analytics in solving real-world business and organisational problems.
+
+## Author
+
+**Ola Olupeka — Data Analyst**
+
+Interests: Data Analytics, Business Intelligence, Data Visualisation, Python, SQL and Reporting Automation.
