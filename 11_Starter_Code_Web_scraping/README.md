@@ -1,71 +1,170 @@
-# Web_Scraping
-Module 11 challenge
+# Mars Exploration: Web Scraping and Weather Data Analysis
 
-Part 1: Scrape Titles and Preview Text from Mars News
+## Project Overview
 
-Open the Jupyter Notebook in the starter code folder named part_1_mars_news.ipynb. You will work in this code as you follow the steps below to scrape the Mars News website.
-Use automated browsing to visit the Mars news siteLinks to an external site.. Inspect the page to identify which elements to scrape.
-Create a Beautiful Soup object and use it to extract text elements from the website.
-Extract the titles and preview text of the news articles that you scraped. Store the scraping results in Python data structures as follows:
-Store each title-and-preview pair in a Python dictionary and, give each dictionary two keys: title and preview. An example is the following:
-{'title': "NASA's MAVEN Observes Martian Light Show Caused by Major Solar Storm", 
- 'preview': "For the first time in its eight years orbiting Mars, NASA’s MAVEN mission witnessed two different types of ultraviolet aurorae simultaneously, the result of solar storms that began on Aug. 27."}
-Store all the dictionaries in a Python list.
-Print the list in your notebook.
-Optionally, store the scraped data in a file (to ease sharing the data with others). To do so, export the scraped data to a JSON file.
+This project explores publicly available Mars news and weather data using Python, automated web browsing, web scraping, data analysis and visualisation techniques.
 
+The project demonstrates how unstructured and semi-structured web data can be extracted, transformed into structured datasets and analysed to uncover meaningful insights.
 
-Part 2: Scrape and Analyse Mars Weather Data
+The project is divided into two parts:
 
-Open the Jupyter Notebook in the starter code folder named part_2_mars_weather.ipynb. You will work in this code as you follow the steps below to scrape and analyse Mars weather data.
+- **Mars News Scraping:** Extracting news article titles and summaries through automated web browsing and web scraping.
+- **Mars Weather Data Analysis:** Extracting and analysing temperature and atmospheric pressure measurements collected by NASA's Curiosity rover to understand weather patterns on Mars.
 
-Use automated browsing to visit the Mars Temperature Data SiteLinks to an external site.. Inspect the page to identify which elements to scrape. Note that the URL is https://static.bc-edx.com/data/web/mars_facts/temperature.html.
-Create a Beautiful Soup object and use it to scrape the data in the HTML table. Note that this can also be achieved by using the Pandas read_html function. However, use Beautiful Soup here to continue sharpening your web scraping skills.
+## Project Objectives
 
-Assemble the scraped data into a Pandas DataFrame. The columns should have the same headings as the table on the website. Here’s an explanation of the column headings:
+- Automate web data collection using Python.
+- Extract structured and unstructured data from HTML web pages.
+- Transform raw web data into structured datasets.
+- Perform data cleaning and data type conversion.
+- Conduct exploratory data analysis (EDA).
+- Identify seasonal temperature and atmospheric pressure patterns on Mars.
+- Communicate analytical findings through data visualisations.
+- Export processed datasets for further analysis and reporting.
 
-id: the identification number of a single transmission from the Curiosity rover
-terrestrial_date: the date on Earth
-sol: the number of elapsed sols (Martian days) since Curiosity landed on Mars
-ls: the solar longitude
-month: the Martian month
-min_temp: the minimum temperature, in Celsius, of a single Martian day (sol)
-pressure: The atmospheric pressure at Curiosity's location
-Examine the data types that are currently associated with each column. If necessary, cast (or convert) the data to the appropriate datetime, int, or float data types.
+## Technologies and Tools
 
-Analyse your dataset by using Pandas functions to answer the following questions:
+- Python
+- Pandas
+- Beautiful Soup
+- Splinter
+- Matplotlib
+- Jupyter Notebook
+- HTML
+- CSV
+- Git and GitHub
 
-How many months exist on Mars?
-How many Martian (and not Earth) days worth of data exist in the scraped dataset?
-What are the coldest and the warmest months on Mars (at the location of Curiosity)? To answer this question:
-Find the average minimum daily temperature for all of the months.
-Plot the results as a bar chart.
-Which months have the lowest and the highest atmospheric pressure on Mars? To answer this question:
-Find the average daily atmospheric pressure of all the months.
-Plot the results as a bar chart.
-About how many terrestrial (Earth) days exist in a Martian year? To answer this question:
-Consider how many days elapse on Earth in the time that Mars circles the Sun once.
-Visually estimate the result by plotting the daily minimum temperature.
-Export the DataFrame to a CSV file.
+## Part 1: Mars News — Web Scraping
 
-Requirements
-Part 1: Scrape Titles and Preview Text from Mars News (40 points)
-Automated browsing (with Splinter) was used to visit the Mars news site, and the HTML code was extracted (with Beautiful Soup). (10 points)
+### Project Description
 
-The titles and preview text of the news articles were scraped and extracted. (20 points)
+This section focuses on developing an automated web scraping process to collect news article titles and preview text from a Mars news website.
 
-The scraped information was stored in the specified Python data structure—specifically, a list of dictionaries. (10 points)
+The extracted information is organised into structured Python data formats, making it easier to access, process and analyse.
 
-Part 2: Scrape and Analyse Mars Weather Data (60 points)
-The HTML table was extracted into a Pandas DataFrame. Either Pandas or Splinter and Beautiful Soup were used to scrape the data. The columns have the correct headings and data types. (15 points)
+### Data Extraction Process
 
-The data was analysed to answer the following questions: (10 points)
+- Used Splinter to automate web browsing and access the Mars news website.
+- Inspected the HTML page structure to identify relevant elements.
+- Used Beautiful Soup to parse HTML content.
+- Extracted news article titles and their corresponding preview text.
+- Stored each article as a Python dictionary containing two keys: `title` and `preview`.
+- Combined the dictionaries into a Python list to create a structured collection of news articles.
+- Displayed the extracted information in Jupyter Notebook.
 
-How many months exist on Mars? (5 points)
-How many Martian days' worth of data are there? (5 points)
-The data was analysed to answer the following questions, and a data visualisation was created to support each answer: (30 points)
+### Skills Demonstrated
 
-Assistance from the following-
-• Tutorial with Michael Wenz • Ask BCS sessions • ChatGPT References:
+- Automated web browsing
+- HTML inspection and parsing
+- Web scraping
+- Text extraction
+- Python lists and dictionaries
+- Transformation of unstructured data into structured data
+- Automated data collection
 
-In-class activities used for this assignment: [https://git.bootcampcontent.com/University-of-Adelaide/UADEL-VIRT-DATA-PT-06-2023-U-LOLC/-/tree/main/01-Lesson-Plans/06-Python-APIs](https://git.bootcampcontent.com/University-of-Adelaide/UADEL-VIRT-DATA-PT-06-2023-U-LOLC/-/tree/main/01-Lesson-Plans/11-Data-Collection)
+## Part 2: Mars Weather — Data Analysis
+
+### Project Description
+
+This section explores historical weather measurements collected by NASA's Curiosity rover on Mars.
+
+Using web scraping, data transformation and exploratory data analysis, the project investigates variations in temperature, atmospheric pressure and Martian seasonal patterns.
+
+### Data Source
+
+The weather dataset was extracted from the following publicly available website:
+
+[Mars Temperature Data](https://static.bc-edx.com/data/web/mars_facts/temperature.html)
+
+### Dataset Description
+
+The dataset contains seven variables:
+
+| Variable | Description |
+|---|---|
+| `id` | Unique identification number of a transmission from the Curiosity rover |
+| `terrestrial_date` | Earth date on which the measurement was recorded |
+| `sol` | Number of elapsed Martian days since Curiosity landed on Mars |
+| `ls` | Solar longitude |
+| `month` | Martian month |
+| `min_temp` | Minimum daily temperature in degrees Celsius |
+| `pressure` | Atmospheric pressure at Curiosity's location |
+
+### Data Extraction and Preparation
+
+The following steps were performed to prepare the dataset for analysis:
+
+- Automated navigation to the Mars weather data website using Splinter.
+- Inspected the HTML structure to identify the relevant weather table.
+- Extracted tabular data using Beautiful Soup.
+- Converted the extracted data into a structured Pandas DataFrame.
+- Assigned appropriate column names.
+- Examined the data types of each variable.
+- Converted variables into appropriate datetime, integer and floating-point data types.
+- Exported the processed dataset to a CSV file.
+
+### Exploratory Data Analysis
+
+The analysis was conducted to answer the following questions:
+
+1. How many months exist in a Martian year?
+2. How many Martian days of weather observations are available in the dataset?
+3. Which Martian months have the lowest and highest average minimum temperatures?
+4. Which Martian months have the lowest and highest average atmospheric pressure?
+5. Approximately how many Earth days make up a Martian year?
+
+### Data Visualisation
+
+Matplotlib was used to create visualisations that communicate weather patterns and support the interpretation of analytical findings.
+
+#### Average Minimum Temperature by Martian Month
+
+A bar chart was created to compare average minimum daily temperatures across Martian months and identify the coldest and warmest periods at Curiosity's location.
+
+#### Average Atmospheric Pressure by Martian Month
+
+A bar chart was developed to compare atmospheric pressure across Martian months and identify periods of high and low atmospheric pressure.
+
+#### Minimum Temperature Over Time
+
+A time-series visualisation was created to investigate recurring temperature patterns and estimate the approximate duration of a Martian year in Earth days.
+
+## Data Export and Reporting
+
+The processed Mars weather dataset was exported to a CSV file, allowing the data to be reused in other analytical tools, visualisation platforms and future research projects.
+
+The Jupyter Notebooks provide a documented and reproducible workflow covering data extraction, preparation, analysis and visualisation.
+
+## Technical Skills Demonstrated
+
+- Web scraping and automated data collection
+- Data extraction and transformation
+- Data cleaning and preparation
+- Data type conversion
+- Exploratory data analysis
+- Data aggregation and statistical calculations
+- Time-series analysis
+- Data visualisation and interpretation
+- Data export and reporting
+- Reproducible analytical workflows
+
+## Future Improvements
+
+- Automate periodic collection of Mars news articles.
+- Perform natural language processing and sentiment analysis on extracted news articles.
+- Investigate correlations between atmospheric pressure and temperature.
+- Develop an interactive Mars weather dashboard using Power BI or Plotly.
+- Explore seasonal forecasting using time-series analysis.
+- Store extracted data in a relational database using SQL.
+
+## Conclusion
+
+This project demonstrates the application of Python in collecting, processing and analysing real-world web data.
+
+By combining automated web scraping, data transformation, exploratory data analysis and visualisation, the project showcases an end-to-end analytical workflow that transforms raw web content into structured datasets and meaningful insights about Martian weather conditions.
+
+## Author
+
+**Ola Olupeka — Data Analyst**
+
+Interests: Data Analytics, Business Intelligence, Web Scraping, Data Visualisation, Python, SQL and Data Science.
